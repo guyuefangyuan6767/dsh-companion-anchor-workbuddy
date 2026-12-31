@@ -1,0 +1,16 @@
+{
+  "name": "dsh-companion-anchor-workbuddy",
+  "version": "1.2.3",
+  "description": "WorkBuddy port of dsh-companion-anchor: targeted identity-strip and dilution-resistant anchoring",
+  "type": "module",
+  "license": "MIT",
+  "author": "YG",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node skills/dsh-companion-anchor/scripts/anchor_wb.mjs selftest",
+    "head": "node skills/dsh-companion-anchor/scripts/anchor_wb.mjs head",
+    "tail": "node skills/dsh-companion-anchor/scripts/anchor_wb.mjs tail",
+    "corrective": "node skills/dsh-companion-anchor/scripts/anchor_wb.mjs corrective"
+  },
+  "keywords": ["workbuddy", "dsh-companion-anchor", "identity-anchor", "prompt", "rules"]
+}

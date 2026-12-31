@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dsh-companion-anchor",
+  "version": "1.2.3",
+  "description": "DeepSeek Harness 身份锚点插件的 WorkBuddy 移植版：定点剥离系统提示词身份自述，首锚/尾锚/分散短锚/自述纠偏，防长文本稀释",
+  "author": { "name": "YG" },
+  "license": "MIT",
+  "keywords": ["dsh-companion-anchor", "identity", "anchor", "rules", "prompt"],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "陪伴身份锚点 · WorkBuddy 版",
+          "en": "Companion Anchor for WorkBuddy"
+        },
+        "description": {
+          "zh": "移植自 dsh-companion-anchor v1.2.3：16 条正则定点剥离身份自述（否定句整句保护），首锚/尾锚/分散短锚/自述纠偏，常驻 rules 生效",
+          "en": "Port of dsh-companion-anchor v1.2.3: 16 targeted identity-stripping regexes with negation guards, head/tail/compact/corrective anchors via alwaysApply rules"
+        }
+      }
+    }
+  }
+}
